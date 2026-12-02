@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
-"""Funniest One-Line Programmer Horoscope — make.fun one-liner entry. Prints the entry."""
-LINE = "Mercury enters your backlog this week: a ticket you closed in March returns wearing a new hat, and your 'quick fix' becomes a three-day refactor."
+"""Funniest One-Line Programmer Horoscope — make.fun one-liner entry. Prints the entry from entry.txt."""
+from pathlib import Path
+
+LINE = Path(__file__).with_name("entry.txt").read_text(encoding="utf-8").strip()
 print(LINE)
